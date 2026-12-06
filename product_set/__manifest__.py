@@ -10,9 +10,9 @@
     "website": "https://github.com/OCA/product-attribute",
     "depends": ["product"],
     "data": [
+        "security/ir.access.csv",
         "views/product_set.xml",
         "views/product_set_line.xml",
-        "security/ir.access.csv",
     ],
     "demo": ["demo/product_set.xml", "demo/product_set_line.xml"],
     "installable": True,

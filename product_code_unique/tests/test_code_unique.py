@@ -2,17 +2,17 @@
 
 import psycopg2
 
-from odoo.tests.common import TransactionCase
 from odoo.tools.misc import mute_logger
 
-from odoo.addons.base.tests.common import DISABLED_MAIL_CREATE_CONTEXT
+from odoo.addons.base.tests.common import BaseCommon
 
 
-class TestCodeUnique(TransactionCase):
+class TestCodeUnique(BaseCommon):
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env = cls.env(context=dict(cls.env.context, **DISABLED_MAIL_CREATE_CONTEXT))
         cls.product_obj = cls.env["product.product"]
         cls.product1 = cls.product_obj.create(
             {"name": "Test Product 1", "default_code": "TSTP1"}

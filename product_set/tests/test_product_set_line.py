@@ -9,8 +9,6 @@ from .common import ProductSetCommon
 class TestProductSetLine(ProductSetCommon):
     """Tests for product.set.line uom_id field."""
 
-    _test_user_groups = None
-
     def test_product_uom_id_false_without_product(self):
         """uom_id is False for section/note lines that have no product."""
         line = self.env["product.set.line"].create(
