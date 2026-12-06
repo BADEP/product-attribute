@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2024 Akretion
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="campaign_seasonality_access_settings" model="ir.access">
+        <field name="name">Seasonality config</field>
+        <field name="model_id" ref="model_seasonality" />
+        <field name="group_id" ref="base.group_system" />
+        <field name="operation">crud</field>
+    </record>
+
+    <record id="campaign_seasonality_access_user" model="ir.access">
+        <field name="name">Seasonality user</field>
+        <field name="model_id" ref="model_seasonality" />
+        <field name="group_id" ref="base.group_user" />
+        <field name="operation">r</field>
+    </record>
+</odoo>

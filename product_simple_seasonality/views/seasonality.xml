@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2024 Akretion
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="seasonality_form_view" model="ir.ui.view">
+        <field name="name">seasonality.form (in product_simple_seasonality)</field>
+        <field name="model">seasonality</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name" />
+                        <field name="company_id" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="seasonality_search_view" model="ir.ui.view">
+        <field name="name">seasonality.search (in product_simple_seasonality)</field>
+        <field name="model">seasonality</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="company_id" />
+            </search>
+        </field>
+    </record>
+
+    <record id="seasonality_tree_view" model="ir.ui.view">
+        <field name="name">seasonality.tree (in product_simple_seasonality)</field>
+        <field name="model">seasonality</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name" />
+                <field name="company_id" />
+            </list>
+        </field>
+    </record>
+
+    <record id="seasonality_act_window" model="ir.actions.act_window">
+        <field name="name">Seasonality</field>
+        <field name="res_model">seasonality</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[]</field>
+        <field name="context">{}</field>
+    </record>
+
+    <record id="seasonality_submenu" model="ir.ui.menu">
+        <field name="name">Seasonality</field>
+        <field name="parent_id" ref="base.menu_custom" />
+        <field name="action" ref="seasonality_act_window" />
+    </record>
+
+    <record id="seasonality_menu_act" model="ir.ui.menu">
+        <field name="name">Seasonalities</field>
+        <field name="parent_id" ref="seasonality_submenu" />
+        <field name="action" ref="seasonality_act_window" />
+    </record>
+</odoo>
