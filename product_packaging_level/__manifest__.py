@@ -3,7 +3,7 @@
 
 {
     "name": "Product Packaging Level",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "development_status": "Beta",
     "category": "Product",
     "summary": "This module binds a product packaging to a packaging level",
