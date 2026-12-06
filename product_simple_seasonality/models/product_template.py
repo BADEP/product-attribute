@@ -9,7 +9,6 @@ class ProductTemplate(models.Model):
 
     seasonality_ids = fields.Many2many(
         "seasonality",
-        string="Seasonality",
         help="This is an informative field to "
         "track which seasons this product should be associated with",
     )

@@ -3,8 +3,7 @@
 
 {
     "name": "Product Simple Seasonality",
-    "summary": """
-        Product seasonality""",
+    "summary": "Product seasonality",
     "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "Akretion,Odoo Community Association (OCA)",
